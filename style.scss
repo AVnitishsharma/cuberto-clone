@@ -1,0 +1,27 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+html,body{
+  width: 100%;
+  height: 100%;
+}
+
+body{
+  .main{
+    width: 100%;
+    background-color: aquamarine;
+    .home{
+      width: 100vw;
+      height: 100vh;
+      nav{
+        background-color: #a3e22f;
+        height: 5vh;
+        width: 100vw;
+        display: flex;
+        
+      }
+    }
+  }
+}
