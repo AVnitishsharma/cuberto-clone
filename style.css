@@ -1,25 +1,90 @@
 * {
   margin: 0;
   padding: 0;
-  box-sizing: border-box;
 }
 
 html, body {
-  width: 100%;
   height: 100%;
+  width: 100%;
+  font-family: "Poppins", sans-serif;
 }
 
-body .main {
+.main {
   width: 100%;
-  background-color: aquamarine;
 }
-body .main .home {
-  width: 100vw;
-  height: 100vh;
+.main .home {
+  width: 100%;
 }
-body .main .home nav {
-  background-color: #a3e22f;
-  height: 5vh;
-  width: 100vw;
+.main .home nav {
   display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 30px;
+}
+.main .home nav img {
+  width: 100px;
+}
+.main .home nav .right {
+  display: flex;
+  gap: 20px;
+}
+.main .home nav .right a {
+  text-decoration: none;
+  color: #000;
+  font-weight: 700;
+}
+.main .home nav .right i {
+  font-size: 20px;
+}
+.main .home .center {
+  width: auto;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: start;
+  padding: 0 15%;
+  margin-top: 30vh;
+}
+.main .home .center h5 {
+  font-size: 20px;
+  font-weight: 500;
+  color: #171717;
+  letter-spacing: -1px;
+}
+.main .home .center .text {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 20px;
+}
+.main .home .center .text h1 {
+  font-size: 100px;
+  font-weight: 600;
+  line-height: 1.2;
+  letter-spacing: -5px;
+  color: transparent;
+  -webkit-text-stroke: 1px #353535;
+}
+.main .home .paragraph {
+  padding: 0 15%;
+  margin-top: 35vh;
+}
+.main .home .paragraph p {
+  font-size: 20px;
+  font-weight: 400;
+  color: #353535;
+  line-height: 1.5;
+}
+.main .home .paragraph p::-moz-selection {
+  background: #000;
+  color: #fff;
+}
+.main .home .paragraph p::selection {
+  background: #000;
+  color: #fff;
+}
+.main .home .last {
+  width: 100%;
+  height: 100vh;
+  background: lightgray;
 }/*# sourceMappingURL=style.css.map */
